@@ -16,7 +16,7 @@
  | Skin | Made for |
  |---|---|
  | VA2CST Dark Glass | [Thetis 2.10.3.15-HL2 by MI0BOT](https://github.com/mi0bot) |
- | VA2CST Black Glass | Thetis 2.10.3.12-HL2 (update for 2.10.3.15 in progress) |
+ | VA2CST Black Glass | [Thetis 2.10.3.15-HL2 by MI0BOT](https://github.com/mi0bot) |
 
  Using an older version of Thetis or PowerSDR? Download the [legacy release](https://github.com/Aleziss/OpenHPSDR-Thetis-Skins/releases). It contains the files and renaming instructions for Thetis 2.10.0 to 2.10.3.12.
 
@@ -34,7 +34,7 @@
  * `Console\_options\panelOptions.full.png` - Taller options panel for the xPA buttons. Copy it to `Console\` and rename it to `panelOptions.png` if you use the xPA buttons.
 
  ## Folders you can ignore
- * `Console\_templates` - Button and panel templates by size, used to build the skin. Not read by Thetis.
+ * `Console\_templates` (Dark Glass) - Button and panel templates by size, used to build the skin. Not read by Thetis.
  * `Console\_old` - Files for controls that no longer exist in recent Thetis versions. Not read by Thetis.
 
  ## VA2CST Dark Glass - Skin description
@@ -56,6 +56,13 @@
 
 <details>
   <summary>Revisions:</summary>
+
+ ## 2026-12-21-02.
+ * Black Glass - Added missing RX2 panels
+ * Black Glass - Fix panelVFO was not displayed correctly
+ * Black Glass - New panelOptions without xPA space, xPA version moved to `Console\_options`
+ * Black Glass - Moved unused files to `Console\_old`
+ * Black Glass - Tested skins with most recent release of [Thetis 2.10.3.15-HL2 by MI0BOT](https://github.com/mi0bot).
 
  ## 2026-12-21-01.
  * Removed author prefix from revision notes
