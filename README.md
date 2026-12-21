@@ -43,6 +43,9 @@
  ## VA2CST Black Glass - Skin description
  This skin uses high resolution quality graphics with black glass style buttons with press feedback effect. With an almost fully blacken background (050505) and deep black fade spectral area color, hopefully it will suit for deeper dark viewing environments.
 
+ ## Credits
+ Dark Glass and Black Glass button graphics are based on the Encompass template by NTDesigns LLC, used with permission for this free, open-source project. These graphics are not covered by the MIT License of this repository. Please contact the author before reusing them elsewhere.
+
  ## Notes
  The skins are provided as-is without any warranty that there will be no visual defects or create instability on any of the OpenHPSDR family softwares.
  
