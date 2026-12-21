@@ -43,6 +43,11 @@
 <details>
   <summary>Revisions:</summary>
 
+ ## 2026-12-21-00.
+ * VA2CST - Update to this file
+ * VA2CST - Added Dark Glass missing pannels
+ * VA2CST - Fix panelvfo was not displayed correctly
+
  ## 2026-04-03-00.
  * VA2CST - Update to this file
  * VA2CST - Added Dark & Black Glass missing CW APF type buttons
