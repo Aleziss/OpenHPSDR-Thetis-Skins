@@ -45,8 +45,9 @@
 
  ## 2026-12-21-00.
  * VA2CST - Update to this file
- * VA2CST - Added Dark Glass missing pannels
- * VA2CST - Fix Dark Glass panelvfo was not displayed correctly
+ * VA2CST - Added Dark Glass missing panels
+ * VA2CST - Fix Dark Glass panelVFO was not displayed correctly
+ * VA2CST - Dark Glass - Tested skins with most recent release of [Thetis 2.10.3.15-HL2 by MI0BOT](https://github.com/mi0bot).
 
  ## 2026-04-03-00.
  * VA2CST - Update to this file
