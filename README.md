@@ -58,42 +58,43 @@
   <summary>Revisions:</summary>
 
  ## 2026-12-21-01.
- * VA2CST - Update to this file: simplified instructions, older Thetis versions now in the legacy release
- * VA2CST - Dark Glass - Moved templates to `Console\_templates`, unused files to `Console\_old`, xPA panel to `Console\_options`
+ * Removed author prefix from revision notes
+ * Update to this file: simplified instructions, older Thetis versions now in the legacy release
+ * Dark Glass - Moved templates to `Console\_templates`, unused files to `Console\_old`, xPA panel to `Console\_options`
 
  ## 2026-12-21-00.
- * VA2CST - Update to this file
- * VA2CST - Added Dark Glass missing panels
- * VA2CST - Fix Dark Glass panelVFO was not displayed correctly
- * VA2CST - Dark Glass - Tested skins with most recent release of [Thetis 2.10.3.15-HL2 by MI0BOT](https://github.com/mi0bot).
+ * Update to this file
+ * Added Dark Glass missing panels
+ * Fix Dark Glass panelVFO was not displayed correctly
+ * Dark Glass - Tested skins with most recent release of [Thetis 2.10.3.15-HL2 by MI0BOT](https://github.com/mi0bot).
 
  ## 2026-04-03-00.
- * VA2CST - Update to this file
- * VA2CST - Added Dark & Black Glass missing CW APF type buttons
- * VA2CST - Updated Dark & Black Glass screen preview with Thetis 2.10.3.12-HL2
- * VA2CST - Dark & Black Glass - Tested skins with most recent release of [Thetis 2.10.3.12-HL2 by MI0BOT](https://github.com/mi0bot).
+ * Update to this file
+ * Added Dark & Black Glass missing CW APF type buttons
+ * Updated Dark & Black Glass screen preview with Thetis 2.10.3.12-HL2
+ * Dark & Black Glass - Tested skins with most recent release of [Thetis 2.10.3.12-HL2 by MI0BOT](https://github.com/mi0bot).
  
  ## 2024-02-26-00.
- * VA2CST - Update to this file
- * VA2CST - Dark & Black Glass - Tested skins with most recent release of [Thetis 2.10.3.4-HL2 by MI0BOT](https://github.com/mi0bot).
+ * Update to this file
+ * Dark & Black Glass - Tested skins with most recent release of [Thetis 2.10.3.4-HL2 by MI0BOT](https://github.com/mi0bot).
 
  ## 2024-01-16-02.
- * VA2CST - Update to this file
- * VA2CST - Dark Glass - Added panels to Display2, DSP and MultiRX area.
- * VA2CST - Dark Glass - Update preview picture with latest panels.
+ * Update to this file
+ * Dark Glass - Added panels to Display2, DSP and MultiRX area.
+ * Dark Glass - Update preview picture with latest panels.
 
  ## 2024-01-16-01.
- * VA2CST - Dark & Black Glass - Updates on preview pictures to reflect most recent version of Thetis.
+ * Dark & Black Glass - Updates on preview pictures to reflect most recent version of Thetis.
    
  ## 2024-01-16-00.
- * VA2CST - Update to this file
- * VA2CST - Dark & Black Glass - Updates on various panels to reflect proper alignment in the lastest version of Thetis.
+ * Update to this file
+ * Dark & Black Glass - Updates on various panels to reflect proper alignment in the lastest version of Thetis.
 
  ## 2024-01-07-00.
  * Updates to this file, removed pre-release description in 2023-12-22-00
 
  ## 2023-12-22-00.
- * VA2CST - Happy Holydays to everyone !
+ * Happy Holydays to everyone !
  * VA2CST Dark & Black Glass - The current files in both folders are **still for use with Thetis v2.10.3.4.**
  * VA2CST Dark & Black Glass - Added and modified 3 panels to fit Thetis v2.10.3.5.
  	* Visual aspect of graphics positioning has been adjusted and centered properly.
